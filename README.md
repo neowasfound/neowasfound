@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Neo</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Statistics+Graduate;Building+with+Python+%26+SQL;Building+Breaking+FIXING" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Statistics+Graduate;Building+Breaking+FIXING" />
 </p>
 
 I'm a Computer Science and Statistics graduate from North-West University, interested in software development & data science. 
