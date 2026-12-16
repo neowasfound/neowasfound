@@ -18,14 +18,3 @@ I'm interested in software development, data science, and machine learning. I en
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,postgres,git,github,vscode&theme=dark" />
 </p>
-
-### 🎯 Interests
-
-- Machine Learning & AI
-- Data Science & Statistical Modelling
-- Backend Development
-- Building practical software projects
-
-### 📫 Connect with me
-
-- GitHub: [@neowasfound](https://github.com/neowasfound)
