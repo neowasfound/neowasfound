@@ -5,8 +5,8 @@
 </p>
 
 <p>
-  <img src="assets/nwu-logo.png" width="22" alt="NWU logo" align="middle">
-  **North-West University Alumni** · Interested in software development and data science.
+  <img src="assets/NWU-logo.png" width="22" alt="NWU logo" align="middle">
+  <strong>North-West University Alumni</strong> · Interested in software development and data science.
 </p>
 
 ### 🔭 What I'm working on
