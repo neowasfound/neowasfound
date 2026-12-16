@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi there 👋, I'm Neo</h1>
 
 <p align="center">
@@ -5,7 +6,7 @@
 </p>
 
 <p>
-  <img src="assets/NWU-logo.png" width="22" alt="NWU logo" align="middle">
+  <img src="https://raw.githubusercontent.com/neowasfound/neowasfound/main/assets/NWU-logo.png" width="44" alt="NWU logo" align="middle">
   <strong>North-West University Alumni</strong> · Interested in software development and data science.
 </p>
 
