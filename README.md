@@ -12,7 +12,7 @@
 
 ### 🔭 What I'm working on
 
-- **[NBA Centre](https://github.com/neowasfound/NBA_Centre)**: A Flask-based NBA application with API integration, PostgreSQL storage, automated data synchronisation, and deployment.
+- **[NBA Centre](https://github.com/neowasfound/NBA_Centre)**: A Flask based NBA application with API integration, PostgreSQL storage, automated data synchronisation, and deployment.
 - **[HumanOS Intelligence](https://github.com/neowasfound/HUMAN-OS-Personal-behavioral-data-science-project)**: A personal behavioural data science project exploring the relationship between daily habits, wellbeing, and productivity.
 
 <h3 align="center">🛠️ Technologies & Tools</h3>
