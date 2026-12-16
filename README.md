@@ -4,9 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Statistics+Graduate;Building+with+Python+%26+SQL;Building+Breaking+FIXING" />
 </p>
 
-I'm a Computer Science and Statistics graduate from North-West University, South Africa.
-
-I'm interested in software development, data science. 
+I'm a Computer Science and Statistics graduate from North-West University, interested in software development & data science. 
 ### 🔭 What I'm working on
 
 - **[NBA Centre](https://github.com/neowasfound/NBA_Centre)**: A Flask-based NBA application with API integration, PostgreSQL storage, automated data synchronisation, and deployment.
