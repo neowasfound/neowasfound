@@ -13,13 +13,11 @@ I'm interested in software development, data science, and machine learning. I en
 - **[NBA Centre](https://github.com/neowasfound/NBA_Centre)**: A Flask-based NBA application with API integration, PostgreSQL storage, automated data synchronisation, and deployment.
 - **[HumanOS Intelligence](https://github.com/neowasfound/HUMAN-OS-Personal-behavioral-data-science-project)**: A personal behavioural data science project exploring the relationship between daily habits, wellbeing, and productivity.
 
-### 🛠️ Technologies
+<h3 align="center">🛠️ Technologies & Tools</h3>
 
-- **Languages:** Python, SQL
-- **Data & Statistics:** SAS, statistical modelling, data analysis
-- **Development:** Flask, HTML, CSS, PostgreSQL, Git
-- **Currently exploring:** Machine Learning, APIs, cloud technologies
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,git,github,vscode&theme=dark" />
+</p>
 ### 🎯 Interests
 
 - Machine Learning & AI
