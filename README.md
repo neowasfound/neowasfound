@@ -6,8 +6,8 @@
 </p>
 
 <p>
- <img src="https://raw.githubusercontent.com/neowasfound/neowasfound/main/assets/NWU-logo.png" width="44" alt="NWU logo" style="vertical-    align: 2px;">
-  <strong>North-West University Alumni</strong> · Interested in software development and data science.
+  <strong>North-West University Alumni</strong>
+  <img src="https://raw.githubusercontent.com/neowasfound/neowasfound/main/assets/NWU-logo.png" width="44" alt="NWU logo" style="vertical-align: -2px;">
 </p>
 
 ### 🔭 What I'm working on
