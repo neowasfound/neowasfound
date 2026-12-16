@@ -28,3 +28,13 @@ I'm interested in software development, data science, and machine learning. I en
 ### 📫 Connect with me
 
 - GitHub: [@neowasfound](https://github.com/neowasfound)
+
+<h3 align="center">📊 GitHub Statistics</h3>
+
+<p align="center">
+  <img height="180"
+    src="https://github-readme-stats.vercel.app/api?username=neowasfound&show_icons=true&theme=tokyonight&hide_border=true" />
+
+  <img height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=neowasfound&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
