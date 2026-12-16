@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**neowasfound/neowasfound** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Neo, a Computer Science and Statistics graduate from North-West University, South Africa.
 
-Here are some ideas to get you started:
+I'm interested in software development, data science, and machine learning. I enjoy working with data, building applications, and figuring out how things work behind the scenes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm working on
+
+- **[NBA Centre](https://github.com/neowasfound/NBA_Centre)**: A Flask-based NBA application with API integration, PostgreSQL storage, automated data synchronisation, and deployment.
+- **[HumanOS Intelligence](https://github.com/neowasfound/HUMAN-OS-Personal-behavioral-data-science-project)**: A personal behavioural data science project exploring the relationship between daily habits, wellbeing, and productivity.
+
+### 🛠️ Technologies
+
+- **Languages:** Python, SQL
+- **Data & Statistics:** SAS, statistical modelling, data analysis
+- **Development:** Flask, HTML, CSS, PostgreSQL, Git
+- **Currently exploring:** Machine Learning, APIs, cloud technologies
+
+### 🎯 Interests
+
+- Machine Learning & AI
+- Data Science & Statistical Modelling
+- Backend Development
+- Building practical software projects
+
+### 📫 Connect with me
+
+- GitHub: [@neowasfound](https://github.com/neowasfound)
