@@ -1,10 +1,14 @@
 <h1 align="center">Hi there 👋, I'm Neo</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Statistics+Graduate;Building+Breaking+FIXING" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Statistics+Graduate;Building+Things;Breaking+Things;Fixing+Things" />
 </p>
 
-North-West University Alumni, interested in software development & data science. 
+<p>
+  <img src="assets/nwu-logo.png" width="22" alt="NWU logo" align="middle">
+  **North-West University Alumni** · Interested in software development and data science.
+</p>
+
 ### 🔭 What I'm working on
 
 - **[NBA Centre](https://github.com/neowasfound/NBA_Centre)**: A Flask-based NBA application with API integration, PostgreSQL storage, automated data synchronisation, and deployment.
