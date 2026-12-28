@@ -1,4 +1,3 @@
-
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Neo</h1>
 
 <img src="https://raw.githubusercontent.com/neowasfound/neowasfound/main/assets/developer-banner.gif" alt="Pixel art developer coding at a desk" width="100%" />
